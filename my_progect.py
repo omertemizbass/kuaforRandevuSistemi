@@ -1,5 +1,7 @@
 
-import math
+faiz = {faiz : 2.47, }
+
+
 
 
 
